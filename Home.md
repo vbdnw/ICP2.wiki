@@ -19,8 +19,10 @@ Here is the video that displays and has play, pause controls.
 
 ## Task 2 CSS:
 Additional notification icon and my profile picture is added to the existing code. Also recently visited tabs are placed below the google search bar.
+![](https://github.com/vbdnw/ICP2/blob/main/Snapshots/Screenshot%20(280).png)
+![](https://github.com/vbdnw/ICP2/blob/main/Snapshots/Screenshot%20(281).png)
 
-
+![](https://github.com/vbdnw/ICP2/blob/main/Snapshots/Screenshot%20(282).png)
 
 
 ## Task 3 GRID:
